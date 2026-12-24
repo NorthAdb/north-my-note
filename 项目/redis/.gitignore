@@ -1,0 +1,6 @@
+# 仅作用于项目/redis：忽略 Archify 中间产物与检查报告，保留最终 Markdown 及 SVG/HTML 图示
+.archify/
+diagrams/*.json
+diagrams/*.png
+diagrams/*.jpg
+diagrams/*.webp
